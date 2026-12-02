@@ -257,7 +257,7 @@ st.sidebar.markdown("[Marine Forecast - EastCoast](https://511nl.ca/map#MarineWe
 st.sidebar.markdown("[511NL - Ferry Updates](https://511nl.ca/list/ferryterminalsforlist) Info about delays and cancellations")
 st.sidebar.markdown("[GovNL Official Bell Island - Portugal Cove Schedules](https://www.gov.nl.ca/ti/ferryservices/schedules/a-bipc/)")
 st.sidebar.markdown("[Bell Island Ferry Facebook Group](https://www.facebook.com/groups/232199710220394)")
-st.sidebar.markdown("[NTV Live Webcam - Bell Island](https://ntvplus.ca/pages/webcam-stphilips-bellisland) View lineup")
+st.sidebar.markdown("[NTV Live Webcam - Bell Island](https://c.streamhoster.com/embed/media/Wwsd4L/iNAKKlds0Mh/Jupx5hscErZ_5) View lineup")
 st.sidebar.markdown("[Ferry map tracking](https://www.marinetraffic.com/en/ais/home/centerx:-52.901/centery:47.624/zoom:13)")
 
 # Dropdown for day selection
