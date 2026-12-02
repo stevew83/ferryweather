@@ -131,8 +131,9 @@ st.image("Screenshot_20260611-074949.png", width=60, link="https://511nl.ca/list
 
 # --- Schedule selection ---
 SCHEDULES = {
-    "Legionnaire–Flanders": "ferry_schedule.csv",
     "Legionnaire One Vessel": "legionnaireonevessel.csv",
+    "Legionnaire One Vessel - Enhanced": "legionnaire-enhanced.csv",
+    "Legionnaire–Flanders": "ferry_schedule.csv"
 }
 
 # Dropdown for schedule selection
